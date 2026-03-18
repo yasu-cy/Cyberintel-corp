@@ -1,0 +1,215 @@
+/* ===============================
+   GLOBAL STYLES
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0a0f1b, #111827);
+  color: #e5e7eb;
+  line-height: 1.6;
+}
+
+/* ===============================
+   HEADER
+================================= */
+
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to right, #0f172a, #1e293b);
+  border-bottom: 1px solid #1f2937;
+}
+
+.logo {
+  width: 90px;
+  margin-bottom: 15px;
+}
+
+header h1 {
+  font-size: 2.8rem;
+  color: #38bdf8;
+  letter-spacing: 1px;
+}
+
+header p {
+  margin-top: 8px;
+  font-size: 1rem;
+  color: #9ca3af;
+}
+
+/* ===============================
+   NAVIGATION
+================================= */
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 18px;
+  background-color: #0f172a;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #1f2937;
+}
+
+nav a {
+  text-decoration: none;
+  color: #e5e7eb;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* Special Buttons */
+
+.about-btn,
+.contact-btn {
+  background-color: #38bdf8;
+  color: #0a0f1b;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.about-btn:hover,
+.contact-btn:hover {
+  background-color: #0ea5e9;
+  color: white;
+}
+
+/* ===============================
+   SECTIONS
+================================= */
+
+section {
+  padding: 70px 10%;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
+  color: #38bdf8;
+}
+
+/* ===============================
+   SERVICES CARDS
+================================= */
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: rgba(30, 41, 59, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid #1f2937;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.4s ease;
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  color: #f8fafc;
+}
+
+.card p {
+  color: #9ca3af;
+  margin-bottom: 20px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #38bdf8;
+  box-shadow: 0 10px 25px rgba(56, 189, 248, 0.2);
+}
+
+/* Learn More Button */
+
+.learn-btn {
+  text-decoration: none;
+  padding: 8px 16px;
+  background-color: #38bdf8;
+  color: #0a0f1b;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.learn-btn:hover {
+  background-color: #0ea5e9;
+  color: white;
+}
+
+/* ===============================
+   INTELLIGENCE SECTION
+================================= */
+
+#intelligence p {
+  text-align: center;
+  margin-bottom: 12px;
+  color: #cbd5e1;
+}
+
+/* ===============================
+   CHALLENGES LIST
+================================= */
+
+#challenges ul {
+  max-width: 600px;
+  margin: auto;
+  list-style: none;
+}
+
+#challenges li {
+  padding: 12px;
+  margin-bottom: 12px;
+  background-color: #1e293b;
+  border-left: 4px solid #38bdf8;
+  border-radius: 6px;
+}
+
+/* ===============================
+   FOOTER
+================================= */
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background-color: #0f172a;
+  border-top: 1px solid #1f2937;
+  color: #9ca3af;
+  font-size: 0.9rem;
+}
+
+/* ===============================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+  nav {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+
+  section {
+    padding: 50px 5%;
+  }
+}
